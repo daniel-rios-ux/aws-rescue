@@ -1,0 +1,17 @@
+*.js
+!jest.config.js
+*.d.ts
+node_modules
+
+# CDK asset staging directory
+.cdk.staging
+cdk.out
+
+# Python / Lambda local
+__pycache__/
+*.pyc
+.venv/
+
+# OS / editor
+.DS_Store
+*.log
